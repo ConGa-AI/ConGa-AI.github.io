@@ -4,7 +4,7 @@ Public guide: [GitHub · Data setup](https://github.com/ConGa-AI/AI-Forge/blob/m
 
 ![Data setup](/assets/ai-forge/data.png)
 
-This screen covers two things: the **Vector database** on this computer, and **which file types** it can read.
+This screen covers three things: the **Vector database** on this computer, **document processing**, and **which file types** it can read.
 
 Terms: [Overview · Terms](/docs/AI-Forge/Overview#terms).
 
@@ -22,7 +22,13 @@ Turns files into searchable private data that stays on this computer.
 
 If you skip install, assistants still launch, but you cannot import files.
 
-The trash control is **Remove**. The confirmation says the install **and every dataset on this computer** will be deleted.
+The trash control is **Remove**. The confirmation says the vector database, document processing, and every dataset on this computer will be deleted.
+
+## Document processing
+
+Installed and removed together with the vector database. PDF, Office, and text inside figures are read on this computer.
+
+If the vector database is already installed and document processing is missing, opening this screen starts that install. Until it is ready, [Library](/docs/AI-Forge/Library) says to install document processing. If the vector database is the missing piece, the title says to install and start it.
 
 ## Format modules
 

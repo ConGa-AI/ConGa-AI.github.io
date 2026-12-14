@@ -8,7 +8,7 @@ The sidebar label is **Data library**.
 
 After files are in a dataset, launched assistants can search them. Pick a dataset on the left; files appear as a list.
 
-If you are not connected, the service key has not passed vectorizing checks, or the vector database is not ready, the page lists the missing steps and lets you jump there.
+When a dataset cannot be created yet, the page lists the vector database, document processing, and the key's vectorizing check separately. The title names only the step that is still open.
 
 ## Create a dataset
 
@@ -36,3 +36,5 @@ Click a row to open **Document contents**. Search passages, then read **Searchab
 ## Using it with an assistant
 
 Enable **Local library** on [MCP](/docs/AI-Forge/MCP), apply, then launch from [Agents](/docs/AI-Forge/Agents) and ask in ordinary language.
+
+You can also ask an assistant to import for you, e.g. "import the manuals folder into the Manuals dataset". Files it imports show up here after you switch screens once.

@@ -48,6 +48,14 @@ The install and every dataset on this computer. To drop one file, use **Delete d
 
 Download it first until it says **Downloaded — ready to enable**. Then **Apply to agents** and relaunch. Node.js 22 or newer may be required. See [MCP](/docs/AI-Forge/MCP).
 
+## Can an assistant read a PDF or add files to a dataset itself?
+
+Yes. Turn on **Local library** in [MCP](/docs/AI-Forge/MCP), apply, and relaunch the assistant. "Read spec.pdf" only reads; "import the docs folder into Manuals" stores it so it is searchable later. Formats depend on [Data setup](/docs/AI-Forge/Data). Assistants import or delete only when you ask.
+
+## An assistant imported files but Library does not show them
+
+Switch to another screen and back; the list refreshes.
+
 ## Why is there no in-progress state?
 
 The list is at most 10 shortcuts for launch only. Watch and stop work in the assistant’s own window.
