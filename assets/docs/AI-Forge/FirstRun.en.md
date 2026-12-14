@@ -51,4 +51,4 @@ Open **Agents**, pick an assistant, click **Add folder**, then click the folder 
 
 ## 6. (Optional) MCP
 
-After the key works, open [MCP](/docs/AI-Forge/MCP). Turn on **Local library**. To let an assistant open a local browser, download **Browser control**, enable it, then **Apply to agents**. The next launch picks it up.
+After the key works, open [MCP](/docs/AI-Forge/MCP). Turn on **Local library** (search, read files directly, look at images, import when asked); the built-in **Web pages** reader is already on. To let an assistant open a local browser, download **Browser control**, enable it, then **Apply to agents**. The next launch picks it up.

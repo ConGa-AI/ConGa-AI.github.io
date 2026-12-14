@@ -27,7 +27,7 @@ Connection, authorization, and assistant install all happen in the app. These pa
 | **Dataset** | A named box. Pick one on Data library, then import. |
 | **Agent** | The assistant that edits your project. It opens in a **new window** in the folder you chose. The six labels are OpenCode, Claude Code, Codex, Grok Build, Hermes Agent, and Pi. |
 | **Recent projects** | At most 10 shortcuts. Click to launch. They do not show in-progress work and do not close that window. |
-| **MCP** | Tools written into assistants at launch: **Local library**, optional **Browser control**, and channel services this key may use. |
+| **MCP** | Tools written into assistants at launch: **Local library** (search, read files directly, look at images, import when asked), built-in **Web pages**, optional **Browser control**, and channel services this key may use. |
 
 Do not mix the two keys. Always use **Copy key**; do not select the shortened line on screen.
 
